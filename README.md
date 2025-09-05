@@ -4,7 +4,7 @@
 </head>
 <body>
 
-<h1>Wolt 300 KR Promo Code Danmark</h1>
+<h1>Wolt 300 KR Promo Code Danmark HKVG27U</h1>
 
 <img src="https://raw.githubusercontent.com/promo-code-wolt/Wolt-promo-code/refs/heads/main/wolt-promo-hkvg27u.jpg" alt="Wolt Promo Code Danmark">
 
